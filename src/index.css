@@ -1,0 +1,41 @@
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORTS — DO NOT DELETE THIS COMMENT */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORTS MUST NEVER BE DELETED OR REORDERED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+body {
+  background-color: #f3f0ea;
+  color: #0c0c0b;
+  font-family: 'Archivo', Helvetica, Arial, sans-serif;
+}
+::selection {
+  background-color: #5e7050;
+  color: #f3f0ea;
+}
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+.hairline {
+  border-color: rgba(12, 12, 11, 0.14);
+}
+.hairline-dark {
+  border-color: rgba(243, 240, 234, 0.16);
+}
+*:focus-visible {
+  outline: 2px solid #5e7050;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
